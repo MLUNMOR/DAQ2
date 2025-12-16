@@ -1,0 +1,39 @@
+# depslib dependency file v1.0
+1764787784 source:w:\iis2025\pb1\main.c
+	<stdio.h>
+	<stdlib.h>
+	"inidaq.h"
+	"analog.h"
+
+1763493837 source:w:\iis2025\codigo_daq\inidaq.c
+	<stdint.h>
+	<stdio.h>
+	"inidaq.h"
+
+1763493394 w:\iis2025\pb1\\inidaq.h
+	"../codigo_daq/cbw.h"
+
+1763493394 w:\iis2025\pb1\inidaq.h
+	"../codigo_daq/cbw.h"
+
+1722337790 w:\iis2025\codigo_daq\cbw.h
+	<windows.h>
+	<time.h>
+
+1763580946 source:w:\iis2025\pb1\digital.c
+	<conio.h>
+	<windows.h>
+	"digital.h"
+	<stdio.h>
+
+1763579673 w:\iis2025\pb1\digital.h
+	"../codigo_daq/cbw.h"
+
+1764787667 source:w:\iis2025\pb1\analog.c
+	<stdio.h>
+	<conio.h>
+	"../codigo_daq/cbw.h"
+	"analog.h"
+
+1764787811 w:\iis2025\pb1\analog.h
+
